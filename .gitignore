@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Python
+.python/
+__pycache__/
+*.py[codz]
+*$py.class

@@ -14,7 +14,7 @@ function App() {
 
   return (
     <main className="container">
-      <h1>Welcome to Tauri + React</h1>
+      <h1>Welcome to Tauri + React + Python</h1>
 
       <div className="row">
         <a href="https://vite.dev" target="_blank">
@@ -26,8 +26,11 @@ function App() {
         <a href="https://react.dev" target="_blank">
           <img src={reactLogo} className="logo react" alt="React logo" />
         </a>
+        <a href="https://www.python.org" target="_blank">
+          <img src="/python.svg" className="logo python" alt="Python logo" />
+        </a>
       </div>
-      <p>Click on the Tauri, Vite, and React logos to learn more.</p>
+      <p>Click on the Tauri, Vite, React and Python logos to learn more.</p>
 
       <form
         className="row"
